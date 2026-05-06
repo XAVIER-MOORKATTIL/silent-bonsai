@@ -1,0 +1,14 @@
+# THE MANUAL LABOUR FILTER
+node_modules/
+.env
+dist/
+build/
+.DS_Store
+
+# THE FACE (FRONTEND) LOGS
+frontend/node_modules/
+frontend/dist/
+
+# THE HEART (BACKEND) LOGS
+backend/node_modules/
+backend/.env
