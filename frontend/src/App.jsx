@@ -6,7 +6,7 @@ function App() {
 
   useEffect(() => {
     // THE UNIVERSAL HANDSHAKE
-    axios.get('http://localhost:5000/api/conferment')
+    axios.get('https://silent-bonsai-heart.onrender.com/api/conferment')
       .then(res => setStatus(res.data.message))
       .catch(err => setStatus("404: BRIDGE BROKEN"));
   }, []);
